@@ -1,0 +1,23 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+.swiftpm/
+.build/
+DerivedData/
+# Built by scripts/build-xcframework.sh; Package.swift uses it when present (local development).
+ios/Frameworks/
+# Secrets
+.env
+samples/ios/Configuration/Secrets.xcconfig
+
+# A library package: apps resolve their own versions.
+/Package.resolved

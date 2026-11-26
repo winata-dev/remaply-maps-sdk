@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The Remaply SDK reads its API key from here. The value comes from Configuration/Secrets.xcconfig. -->
+	<key>REMAPLY_API_KEY</key>
+	<string>$(REMAPLY_API_KEY)</string>
+	<!-- The blue dot and navigation. -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Your location is shown on the map and used for directions and navigation.</string>
+</dict>
+</plist>

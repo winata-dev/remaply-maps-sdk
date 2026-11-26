@@ -1,0 +1,11 @@
+# JitPack builds the Android libraries from a git tag the first time someone asks for that version.
+# See docs/releasing.md. iOS does not use JitPack: SwiftPM reads Package.swift from the tag, and the
+# core framework is attached to the GitHub release.
+#
+# JitPack runs on Linux, so the build skips the iOS targets (core/build.gradle.kts checks JITPACK).
+jdk:
+  - openjdk17
+before_install:
+  - chmod +x gradlew
+install:
+  - ./gradlew :remaply-maps-core:publishToMavenLocal :remaply-maps-android:publishToMavenLocal --stacktrace

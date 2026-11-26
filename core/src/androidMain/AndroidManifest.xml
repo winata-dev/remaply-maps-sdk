@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <!--
+            The API key, from the app's manifest placeholder:
+              android { defaultConfig { manifestPlaceholders["REMAPLY_API_KEY"] = ... } }
+            See docs/api-key.md.
+        -->
+        <meta-data
+            android:name="com.remaply.maps.API_KEY"
+            android:value="${REMAPLY_API_KEY}" />
+
+        <!-- Gives the SDK the application context at startup, so apps need no setup code. -->
+        <provider
+            android:name="com.remaply.maps.RemaplyInitializer"
+            android:authorities="${applicationId}.remaply-maps-init"
+            android:exported="false" />
+    </application>
+</manifest>
